@@ -1,0 +1,102 @@
+
+/* Minimal Firefox Developer Theme */
+
+/* Compact tabs */
+#tabbrowser-tabs {
+  --tab-min-height: 32px !important;
+}
+
+.tab-background {
+  border-radius: 8px !important;
+  margin: 3px 2px !important;
+}
+
+/* Selected tab */
+.tab-background[selected="true"] {
+  background: #292b3d !important;
+}
+
+/* Compact navigation toolbar */
+#nav-bar {
+  min-height: 38px !important;
+  padding-top: 2px !important;
+  padding-bottom: 2px !important;
+}
+
+/* Rounded address bar */
+#urlbar-background {
+  border-radius: 10px !important;
+}
+
+/* Hide tab close buttons until needed */
+.tabbrowser-tab:not([selected]):hover
+.tab-close-button {
+  display: none !important;
+}
+
+/* Reduce toolbar spacing */
+#nav-bar toolbarbutton {
+  margin-inline: 2px !important;
+}
+
+/* Subtle separators */
+#navigator-toolbox {
+  border-bottom: 1px solid #30313d !important;
+}
+
+/* =====================================
+   FIREFOX — MINIMAL DEVELOPER THEME
+   ===================================== */
+
+/* Compact tabs */
+#tabbrowser-tabs {
+  --tab-min-height: 34px !important;
+}
+
+.tab-background {
+  border-radius: 9px !important;
+  margin: 3px 3px !important;
+}
+
+/* Selected tab */
+.tab-background[selected="true"] {
+  background: #252837 !important;
+}
+
+/* Toolbar */
+#nav-bar {
+  min-height: 40px !important;
+  padding: 2px 6px !important;
+}
+
+/* Rounded address bar */
+#urlbar-background {
+  border-radius: 12px !important;
+}
+
+/* Compact toolbar buttons */
+#nav-bar toolbarbutton {
+  margin-inline: 2px !important;
+}
+
+/* Subtle separator */
+#navigator-toolbox {
+  border-bottom: 1px solid #303442 !important;
+}
+
+/* Hide inactive tab close buttons */
+.tabbrowser-tab:not([selected]):not(:hover)
+.tab-close-button {
+  display: none !important;
+}
+
+/* Smooth tab transitions */
+.tabbrowser-tab {
+  transition: opacity 120ms ease !important;
+}
+
+/* Reduce visual clutter */
+#tracking-protection-icon-container {
+  opacity: 0.75 !important;
+}
+
